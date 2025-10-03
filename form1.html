@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <script src="script.js"></script>
+  <form action="method">
+    <fieldset>
+      <legend>Data Pribadi</legend>
+      <input type="text" name="fullname" placeholder="Full Name">
+      <br><br>
+      <input type="number" name="phonenumber" placeholder="Phone Number" maxlength="13">
+      <br><br>
+      <input type="password" name="password" placeholder="Password">
+      <br><br>
+      <input type="email" name="email" placeholder="Email" required>
+      <br><br>
+      <input type="date" name="date" placeholder="Date">
+      <br><br>
+      
+      <h3>Hobi</h3>
+      <input type="checkbox" id="hobi1" name="hobi1" value="berenang" checked>
+      <label>Berenang</label>
+      <br>
+      <input type="checkbox" id="hobi2" name="hobi2" value="Membaca">
+      <label>Membaca</label>
+      <br>
+      <input type="checkbox" id="hobi1" name="hobi1" value="Berkuda">
+      <label>Berkuda</label>
+      <br><br>
+      <h3>Jenis Kelamin</h3>
+      <input type="radio" id="laki-laki" name="jeniskelamin" value="laki-laki">
+      <label>Laki-Laki</label>
+      <br>
+      <input type="radio" id="perempuan" name="jeniskelamin" value="perempuan">
+      <label>Perempuan</label>
+      <br>
+
+      <h3>Pilihan Kelas</h3>
+      <select name="pilihankelas">
+        <option value="phpweb">PHP Web Development</option>
+        <option value="phyton">Phyton Development</option>
+        <option value="thunkable" selected>Thunkable</option>
+      </select>
+      <br><br>
+
+    <input type="reset" name="reset" value="Reset">
+    <input type="submit" name="submit" value="Kirim">
+    </fieldset>
+  </form>
+</body>
+
+</html>

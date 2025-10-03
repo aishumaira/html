@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <script src="script.js"></script>
+  <form action="method">
+    <fieldset>
+      <legend>Data Diri</legend>
+      <label>Nama Depan</label>
+      <input type="name" name="frontname">
+      <br><br>
+      <label>Nama Belakang</label>
+      <input type="name" name="backname">
+      <br><br>
+      <label>Jenis Kelamin</label>
+      <br>
+      <input type="radio" id="laki-laki" name="jeniskelamin" value="laki-laki">
+      <label>Laki-Laki</label>
+      <br>
+      <input type="radio" id="perempuan" name="jeniskelamin" value="perempuan">
+      <label>Perempuan</label>
+      <br><br>
+      <label>Tempat Lahir</label>
+      <input type="addres" name="placeofbirth" placeholder="Kota Tempat Lahir">
+      <label>Tanggal Lahir</label>
+      <input type="date" name="date" placeholder="Date">
+    </fieldset>
+    <br><br>
+    <fieldset>
+      <legend>Alamat</legend>
+      <label>Provinsi</label>
+      <select name="provincy">
+        <option value="banten">Banten</option>
+        <option value="jakarta">Jakarta</option>
+        <option value="jawabarat">Jawa Barat</option>
+        <option value="jawatengah">Jawa Tengah</option>
+        <option value="jawatimur">Jawa Timur</option>
+        <option value="etc">Selainnya</option>
+      </select>
+      <br>
+      <label>Kota</label>
+      <select name="city">
+        <option value="bekasi">Bekasi</option>
+        <option value="jakarta">Jakarta</option>
+        <option value="surabaya">Surabaya</option>
+        <option value="semarang">Semarang</option>
+        <option value="tangerang">Tangerang</option>
+        <option value="etc">Selainnya</option>
+      </select>
+      <br>
+      <label>Kecamatan</label>
+      <select name="city">
+        <option value="gambir">Gambir</option>
+        <option value="kemayoran">Kemayoran</option>
+        <option value="tegalsari">Tegalsari</option>
+        <option value="gubeng">Gubeng</option>
+        <option value="gemah">Gemah</option>
+        <option value="kalicari">Kalicari</option>
+        <option value="batuceper">Batuceper</option>
+        <option value="ciledug">Ciledug</option>
+        <option value="pondokgede">Pondok Gede</option>
+        <option value="jatiasih">Jati Asih</option>
+        <option value="etc">Selainnya</option>
+      </select>
+      <br>
+      <label>Kelurahan</label>
+      <select name="city">
+        <option value="gambir">Gambir</option>
+        <option value="kemayoran">Kemayoran</option>
+        <option value="tegalsari">Tegalsari</option>
+        <option value="gubeng">Gubeng</option>
+        <option value="gemah">Gemah</option>
+        <option value="kalicari">Kalicari</option>
+        <option value="batuceper">Batuceper</option>
+        <option value="ciledug">Ciledug</option>
+        <option value="pondokgede">Pondok Gede</option>
+        <option value="jatiasih">Jati Asih</option>
+        <option value="etc">Selainnya</option>
+      </select>
+      <br>
+      <label>Alamat</label>
+      <textarea name="Alamat" rows="6" cols="30"></textarea>
+    </fieldset>
+    <br><br>
+    <fieldset>
+      <legend>Akun</legend>
+      <label for="email">Email</label>
+       <input type="email" name="email" placeholder="Alamat Email Aktif" required>
+      <br>
+      <label for="username">Username</label>
+      <input type="username" maxlength="10" placeholder="Maksimal 10 Karakter">
+      <br>
+      <label for="password">Password</label>
+      <input type="password" name="password">
+      <br>
+      <label for="password">Konfirmasi Password</label>
+      <input type="passwordconfirm" name="passwordconfirm" placeholder="Masukkan Kembali Password">
+    </fieldset>
+    <br>
+    <fieldset>
+      <legend>Syarat dan Ketentuan</legend>
+      <p>Dengan memilih setuju, anda telah mengikuti <u>Syarat dan Ketentuan</u> yang berlaku.</p>
+    </fieldset>
+  </form>
+</body>
+
+</html>
